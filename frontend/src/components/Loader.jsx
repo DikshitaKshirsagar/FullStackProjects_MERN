@@ -1,0 +1,1 @@
+export default function Loader({ label = 'Loading...' }) { return <div className="py-5 text-center text-secondary"><div className="spinner-border text-primary" role="status" /><p className="mt-3 mb-0">{label}</p></div>; }
